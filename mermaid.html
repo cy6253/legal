@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Mermaid Diagrams for Confluence – Documentation</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Live Mermaid Diagrams for Confluence</h1>
+<p>Write Mermaid diagrams as text in Confluence Cloud and watch them draw as you type.</p>
+
+<h2>Add a diagram</h2>
+<ol>
+<li>Edit a page, type <code>/mermaid</code> and choose <strong>Mermaid Diagram (Live Editor)</strong>.</li>
+<li>Write or paste Mermaid code on the left, or start from one of the 12 templates. The diagram on the right updates as you type.</li>
+<li>Save the diagram (Ctrl+S or Cmd+S also saves), then publish the page.</li>
+</ol>
+<p>To change a diagram later, edit the page, select the diagram and open its editor again.</p>
+
+<h2>Options</h2>
+<ul>
+<li><strong>Theme:</strong> Auto (follows Confluence light and dark mode), default, neutral, dark, forest or base.</li>
+<li><strong>Alignment</strong> and <strong>maximum width</strong> of the diagram on the page.</li>
+<li><strong>Caption</strong> under the diagram (optional).</li>
+</ul>
+
+<h2>Templates</h2>
+<p>Flowchart, sequence, class, state, ER, Gantt, mind map, timeline, pie, git graph, user journey and quadrant. The app uses Mermaid 12.4.1, so most of its other diagram types work too (see Known limits).</p>
+
+<h2>Styles and links</h2>
+<ul>
+<li><code>classDef</code>, <code>style</code>, <code>linkStyle</code> and <code>%%{init}%%</code> settings are applied as written.</li>
+<li>Links added with <code>click</code> open in a new tab. Only web (http, https) and email (mailto) links are allowed.</li>
+</ul>
+
+<h2>Errors</h2>
+<p>If the code has an error, the message names the line, and the last diagram that worked stays visible until you fix it.</p>
+
+<h2>On the published page</h2>
+<ul>
+<li>Every diagram has zoom controls.</li>
+<li>Diagrams also show inside Include Page.</li>
+<li>PDF and Word export show the diagram's Mermaid code in a code block.</li>
+</ul>
+
+<h2>Known limits</h2>
+<ul>
+<li>The ELK layout engine is not included. Diagrams use Mermaid's standard (dagre) layout.</li>
+<li>Icons that need an external icon font, such as Font Awesome, are not shown.</li>
+<li>PDF and Word export show the code, not the picture.</li>
+</ul>
+
+<h2>Your data</h2>
+<p>The app runs in your browser on Atlassian Forge. The diagram code is saved inside the macro on the page, like any other macro setting. The app stores nothing else and sends nothing outside Atlassian. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>Support</h2>
+<p>Email <a href="mailto:quiethyeon@gmail.com">quiethyeon@gmail.com</a>. If a diagram looks wrong, please include its Mermaid code.</p>
+<footer><a href="index.html">Home</a> · <a href="glossary.html">Glossary Lens documentation</a></footer>
+</body></html>
