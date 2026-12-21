@@ -34,20 +34,23 @@
 
 <h2>On the published page</h2>
 <ul>
-<li>Every diagram has zoom controls.</li>
+<li><strong>Zoom and pan:</strong> Zoom in/out (or hold Ctrl/Cmd and scroll), and drag to pan across large diagrams.</li>
+<li><strong>Fullscreen view:</strong> Click <strong>Expand</strong> to inspect large diagrams in a full-viewport modal with mouse-wheel zoom and drag panning (press Escape or Close to return).</li>
+<li><strong>Diagram / Code / Both view:</strong> Switch between the rendered diagram, Mermaid source code, or side-by-side view, with one-click <strong>Copy code</strong>.</li>
+<li><strong>Export images:</strong> Download high-resolution <strong>PNG</strong>, copy PNG directly to your clipboard (<strong>Copy PNG</strong>), or download standalone <strong>SVG</strong>.</li>
+<li><strong>PDF and Word export:</strong> Saving a diagram stores a paper-friendly PNG snapshot as an attachment on that Confluence page, so PDF and Word exports render the actual diagram image (falling back to a Mermaid code block if an attachment cannot be saved).</li>
 <li>Diagrams also show inside Include Page.</li>
-<li>PDF and Word export show the diagram's Mermaid code in a code block.</li>
 </ul>
 
 <h2>Known limits</h2>
 <ul>
 <li>The ELK layout engine is not included. Diagrams use Mermaid's standard (dagre) layout.</li>
 <li>Icons that need an external icon font, such as Font Awesome, are not shown.</li>
-<li>PDF and Word export show the code, not the picture.</li>
+<li>Existing diagrams saved before PDF/Word image export was added continue to export as code blocks until opened and saved once.</li>
 </ul>
 
 <h2>Your data</h2>
-<p>The app runs in your browser on Atlassian Forge. The diagram code is saved inside the macro on the page, like any other macro setting. The app stores nothing else and sends nothing outside Atlassian. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
+<p>The app runs in your browser on Atlassian Forge. The diagram code is saved inside the macro on the page, and a PNG snapshot for PDF/Word export is saved as an attachment on that same Confluence page. The app stores nothing else and sends nothing outside Atlassian. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
 
 <h2>Support</h2>
 <p>Email <a href="mailto:quiethyeon@gmail.com">quiethyeon@gmail.com</a>. If a diagram looks wrong, please include its Mermaid code.</p>

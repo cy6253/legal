@@ -7,18 +7,26 @@
 
 <h2>Set up the glossary</h2>
 <ol>
-<li>Open <strong>Glossary</strong> from the Apps menu in Confluence.</li>
-<li>Choose <strong>Add term</strong>, or <strong>Import CSV</strong> to add many terms at once (format below).</li>
-<li>Confluence admins choose which groups may edit, on the <strong>Glossary</strong> page in Confluence administration. Admins can always edit; everyone else can read.</li>
+<li>Open <strong>Glossary Lens</strong> from the Apps menu in Confluence.</li>
+<li>Start in seconds with <strong>Load 5 sample terms</strong>, choose <strong>Add term</strong>, or use <strong>Import CSV</strong> (with a downloadable template and automatic column matching for Smart Terms and VECTORS Glossary exports).</li>
+<li>Confluence admins choose which groups may edit, on the <strong>Glossary Lens</strong> page in Confluence administration. Admins can always edit; everyone else can read.</li>
 </ol>
 <p><strong>Test on text</strong> shows how the current glossary marks a piece of text you paste in.</p>
+
+<h2>Spaces and multiple definitions</h2>
+<ul>
+<li><strong>Space scoping:</strong> Leave <strong>Spaces</strong> empty for site-wide terms, or enter comma-separated Confluence space keys (for example <code>ENG, DEV</code>) so a term only applies in those spaces.</li>
+<li><strong>Space overrides:</strong> If a space-specific term uses the same name as a site-wide term, the space-specific definition takes priority in that space.</li>
+<li><strong>Multiple definitions (homonyms):</strong> Add more than one meaning for the same term or acronym by assigning different categories (for example <code>IT</code> and <code>Finance</code>) or different spaces. When multiple meanings apply on the same page, all matching definitions appear together with their category badges.</li>
+</ul>
 
 <h2>Read pages with the glossary</h2>
 <ul>
 <li><strong>Glossary terms</strong> under the page title lists the terms the page uses, how often, and how they were written.</li>
-<li><strong>Read with glossary highlights</strong>, in the page's ••• menu, shows the page with every term marked. Hover, focus or tap a term to see its definition.</li>
-<li>Select text and choose <strong>Look up in glossary</strong>. People who can edit the glossary can add a missing term from there.</li>
-<li>The <strong>Glossary list</strong> macro puts a searchable A–Z list on any page, for the whole glossary or one category. In PDF and Word export it becomes a table.</li>
+<li><strong>Read with glossary highlights</strong>, in the page's ••• menu, shows the page with every term marked. Hover, focus or tap a term to see its definition, or turn on <strong>First mention only</strong> to keep busy pages clean.</li>
+<li>URLs (<code>http://</code> and <code>https://</code>) written inside definitions become clickable links automatically.</li>
+<li>Select text and choose <strong>Look up in glossary</strong>. People who can edit the glossary can add a missing term on the spot (optionally limited to the current space).</li>
+<li>The <strong>Glossary list</strong> macro puts a searchable A–Z list on any page, with configurable heading, category filter, space scope and search bar toggle. In PDF and Word export it becomes a table.</li>
 </ul>
 <p>Pages and blog posts are both supported.</p>
 
@@ -33,14 +41,16 @@
 </ul>
 
 <h2>CSV format</h2>
-<p>The first row names the columns. <code>term</code> and <code>definition</code> are required; <code>aliases</code>, <code>category</code> and <code>exact</code> are optional. Columns can be in any order.</p>
-<pre><code>term,aliases,definition,category,exact
-Service level agreement,SLA,"The response and resolution times we promise customers.",Support,
-on-call,,The rotation of engineers who answer alerts outside working hours.,Engineering,yes</code></pre>
+<p>The first row names the columns. <code>term</code> and <code>definition</code> are required; <code>aliases</code>, <code>category</code>, <code>exact</code> and <code>spaces</code> are optional. Columns can be in any order, and common headers from Smart Terms or VECTORS Glossary (such as separate <code>Synonyms</code> and <code>Abbreviations</code> columns) are detected automatically.</p>
+<pre><code>term,aliases,definition,category,exact,spaces
+Service level agreement,SLA,"The response and resolution times we promise customers.",Support,,
+PO,Product Owner,Person who prioritises the team backlog.,Product,,ENG
+PO,Purchase Order,Formal commercial document issued to a supplier.,Finance,,FIN</code></pre>
 <ul>
 <li><strong>aliases:</strong> synonyms and acronyms, separated by <code>;</code> or <code>|</code>.</li>
 <li><strong>exact:</strong> <code>yes</code> for Exact match only; leave it empty for normal matching.</li>
-<li>Import can add new terms and update terms with the same name, or replace the whole glossary.</li>
+<li><strong>spaces:</strong> Confluence space keys separated by <code>;</code> or <code>,</code>; leave empty for all spaces.</li>
+<li>Import can add new terms and update existing terms, or replace the whole glossary.</li>
 <li>Rows with problems are skipped, and each one is listed with its line number and the reason.</li>
 <li><strong>Export CSV</strong> downloads the whole glossary in the same format.</li>
 </ul>
@@ -49,11 +59,11 @@ on-call,,The rotation of engineers who answer alerts outside working hours.,Engi
 <ul>
 <li>Up to 5,000 terms.</li>
 <li>Term or alias: up to 120 characters. Up to 20 aliases per term.</li>
-<li>Definition: up to 2,000 characters. Category: up to 60 characters.</li>
+<li>Definition: up to 2,000 characters. Category: up to 60 characters. Up to 20 spaces per term.</li>
 </ul>
 
 <h2>Your data</h2>
-<p>Glossary terms (term, aliases, definition, category and when it last changed) are stored in Forge storage hosted by Atlassian. Pages are read in the viewer's browser, with the viewer's own permissions, to find terms; page content is never stored. The app sends nothing outside Atlassian. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
+<p>Glossary terms (term, aliases, definition, category, optional space keys and when it last changed) are stored in Forge storage hosted by Atlassian. Pages are read in the viewer's browser, with the viewer's own permissions, to find terms; page content is never stored. The app sends nothing outside Atlassian. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
 
 <h2>Support</h2>
 <p>Email <a href="mailto:quiethyeon@gmail.com">quiethyeon@gmail.com</a>. If a term is not matched as you expect, please include the term and the sentence it appears in.</p>
