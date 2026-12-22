@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glossary Lens for Jira – Documentation</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Glossary Lens for Jira</h1>
+<p>Spot your team's acronyms, synonyms and project-specific terms directly inside every Jira issue — with no browser extension.</p>
+
+<h2>Set up the glossary</h2>
+<ol>
+<li>Open <strong>Glossary Lens</strong> from the <strong>Apps</strong> menu in Jira.</li>
+<li>Start in seconds with <strong>Load 5 sample terms</strong>, click <strong>Add term</strong>, or use <strong>Import CSV</strong> (compatible with spreadsheets, Glossary Lens for Confluence exports, Smart Terms and VECTORS).</li>
+<li>Jira admins choose which Jira groups may edit under <strong>Apps → Manage apps → Glossary Lens</strong>. Admins can always edit; everyone else can read.</li>
+</ol>
+
+<h2>Project scoping and multiple definitions</h2>
+<ul>
+<li><strong>Project scoping:</strong> Leave <strong>Projects</strong> empty for site-wide terms, or enter comma-separated Jira project keys (for example <code>ENG, FIN</code>) so a term only applies to issues in those projects.</li>
+<li><strong>Project overrides:</strong> If a project-specific term shares a name with a site-wide term, the project-specific definition takes priority inside that project.</li>
+<li><strong>Multiple definitions (homonyms):</strong> Add multiple meanings for the same term by assigning different categories (for example <code>IT</code> and <code>Finance</code>) or different projects.</li>
+</ul>
+
+<h2>Use inside Jira issues</h2>
+<ul>
+<li>Open the <strong>Glossary terms</strong> panel on any Jira issue to see every glossary term found across the issue's summary, description and comments, with match counts and variants found.</li>
+<li>Click <strong>Read issue with highlights</strong> to open a highlighted reading view with hover/tap tooltips, clickable links inside definitions, sidebar jump-to-term and a <strong>First mention only</strong> toggle.</li>
+<li>Editors can click <strong>+ Add term</strong> directly inside the issue panel (optionally scoped to the current Jira project).</li>
+</ul>
+
+<h2>How terms are matched</h2>
+<ul>
+<li>Matches synonyms, acronyms, English plurals and possessives, multi-word phrases, nested terms and Korean particles (API를, 용어집에서).</li>
+<li>Uppercase acronyms match only in capitals, preventing false matches in ordinary prose.</li>
+<li>Code blocks and inline code are never highlighted.</li>
+</ul>
+
+<h2>CSV format</h2>
+<p>Required columns: <code>term</code> and <code>definition</code>. Optional: <code>aliases</code> (separated by <code>;</code> or <code>|</code>), <code>category</code>, <code>exact</code> (<code>yes</code>) and <code>projects</code> (or <code>spaces</code> when importing from Glossary Lens for Confluence).</p>
+
+<h2>Your data</h2>
+<p>Glossary entries and editor group settings are stored in Atlassian Forge storage for your site only. Issue content is read in the viewer's browser using the viewer's own Jira permissions and is never stored or sent outside Atlassian. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>Support</h2>
+<p>Email <a href="mailto:quiethyeon@gmail.com">quiethyeon@gmail.com</a>.</p>
+<footer><a href="index.html">Home</a> · <a href="mermaid-jira.html">Mermaid Live Diagram Editor for Jira documentation</a></footer>
+</body></html>

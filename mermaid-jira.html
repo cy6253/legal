@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mermaid Live Diagram Editor for Jira – Documentation</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Mermaid Live Diagram Editor for Jira</h1>
+<p>Add interactive Mermaid diagrams directly to Jira Cloud issues with a live split editor — no external account required.</p>
+
+<h2>Add a diagram to a Jira issue</h2>
+<ol>
+<li>Open any Jira issue and click <strong>Mermaid Diagrams</strong> in the issue panel menu.</li>
+<li>Click <strong>+ Add diagram</strong> (or pick a quick starter template) to open the full-screen split editor.</li>
+<li>Write or paste Mermaid code on the left, watch the live preview update on the right, and click <strong>Save</strong> (or press Ctrl+S / Cmd+S).</li>
+</ol>
+<p>You can attach up to 20 diagrams per issue, organized in tabs.</p>
+
+<h2>Import existing Mermaid blocks</h2>
+<p>If an issue's description or comments already contain <code>mermaid</code> code blocks, the panel detects them automatically and offers a one-click <strong>Import from issue</strong> button.</p>
+
+<h2>Viewer tools</h2>
+<ul>
+<li><strong>Zoom and pan:</strong> Zoom in/out (or hold Ctrl/Cmd and scroll) and drag to pan across large diagrams.</li>
+<li><strong>Fullscreen view:</strong> Click <strong>Expand</strong> for a full-viewport modal with mouse-wheel zoom and drag panning (press Escape or Close to return).</li>
+<li><strong>Diagram / Code / Both view:</strong> Switch between diagram, source code, or side-by-side view with one-click <strong>Copy code</strong>.</li>
+<li><strong>Export images:</strong> Download crisp 2× <strong>PNG</strong>, copy PNG directly to your clipboard (<strong>Copy PNG</strong>), or download standalone <strong>SVG</strong>.</li>
+<li><strong>Themes &amp; dark mode:</strong> Auto theme follows Jira's light and dark mode automatically, or pick default, neutral, dark, forest or base.</li>
+<li><strong>Styles and links:</strong> <code>classDef</code>, <code>style</code>, <code>linkStyle</code>, <code>%%{init}%%</code> and <code>click</code> links work as written. Only web (http, https) and email (mailto) links are allowed.</li>
+</ul>
+
+<h2>Permissions</h2>
+<p>Anyone who can view a Jira issue can view, zoom and export its diagrams. Adding, editing or deleting diagrams requires Jira's standard <strong>Edit Issues</strong> permission on that issue.</p>
+
+<h2>Known limits</h2>
+<ul>
+<li>The ELK layout engine is not included. Diagrams use Mermaid's standard (dagre) layout.</li>
+<li>Icons that need an external icon font, such as Font Awesome, are not shown.</li>
+</ul>
+
+<h2>Your data</h2>
+<p>The app runs entirely on Atlassian Forge. Diagrams are stored in Atlassian Forge storage scoped to your Jira site and issue. No external servers, no external accounts, no data egress and no personal data stored. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>Support</h2>
+<p>Email <a href="mailto:quiethyeon@gmail.com">quiethyeon@gmail.com</a>. If a diagram looks wrong, please include its Mermaid code.</p>
+<footer><a href="index.html">Home</a> · <a href="glossary-jira.html">Glossary Lens for Jira documentation</a></footer>
+</body></html>
